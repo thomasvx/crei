@@ -4,7 +4,7 @@
 </p>
 <br>
 
-[Download _Crei_.](https://github.com/thomasvx/crei/releases/download/v261210/crei.exe)
+[Download _Crei_.](https://github.com/thomasvx/crei/releases/download/v261211/crei.exe)
 
 <p align="center">
   <table>
